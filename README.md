@@ -10,7 +10,7 @@ This repository is the local, presentation-grade demo for our Responsible AI cou
 
 | Live interview | Intersectional bias cube | HR review & appeal |
 |---|---|---|
-| ![Screen 1](docs/screenshots/1-live-interview.png) | ![Screen 2](docs/screenshots/2-bias-cube.png) | ![Screen 3](docs/screenshots/3-hr-review.png) |
+| ![Screen 1](Desktop/1-live-interview.png) | ![Screen 2](Desktop/2-bias-cube.png) | ![Screen 3](Desktop/3-hr-review.png) |
 
 ## Quick start
 
